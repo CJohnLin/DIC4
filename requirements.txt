@@ -1,0 +1,12 @@
+torch>=2.0.0
+torchvision
+torchaudio
+stable-baselines3[extra]>=2.0.0
+gymnasium>=0.28.1
+yfinance
+pandas
+numpy
+plotly
+streamlit
+scikit-learn
+matplotlib
