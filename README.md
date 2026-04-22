@@ -2,6 +2,10 @@
 
 本專案旨在建立一個結合「聰明錢概念 (Smart Money Concept, SMC)」與「深度強化學習 (Deep Reinforcement Learning, DRL)」的端到端演算法交易系統，並附帶一個基於 Streamlit 的互動式分析應用程式 (App)。
 
+## 🌐 Live Demo 線上展示
+
+👉 **[點此訪問 SMC+DRL 互動式分析儀表板](https://gvnpp97fgue3vhc693rvsr.streamlit.app/)**
+
 ## 🎯 系統架構
 
 1. **資料擷取與對齊 (`src/data_loader.py`)**
